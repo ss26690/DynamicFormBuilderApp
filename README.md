@@ -74,32 +74,6 @@ You do not need to touch Swift code for normal JSON changes (new fields, labels,
 
 ---
 
-## Run tests
-
-### From Xcode
-
-Press **Cmd + U** to run all tests (33 at the time of writing).
-
-To run only the full-flow integration tests:
-
-1. Open the Test navigator (Cmd + 6).
-2. Expand `DynamicFormBuilderAppTests` → `FormFlowIntegrationTests`.
-3. Click the diamond next to any test, or run the whole group.
-
-### From Terminal
-
-```bash
-cd "/path/to/DynamicFormBuilderApp"
-
-xcodebuild test \
-  -scheme DynamicFormBuilderApp \
-  -destination 'platform=iOS Simulator,name=iPhone 17,OS=26.2'
-```
-
-Replace the simulator name if yours is different (`xcrun simctl list devices available`).
-
----
-
 ## Test layout
 
 ```
@@ -231,21 +205,6 @@ Screenshots live in `docs/screenshots/`. They are linked at the top of this READ
 | `02-validation-errors.png` | Tap Save without filling required fields — red borders / error text |
 | `03-save-success-alert.png` | Fill form correctly, tap Save, “Saved” alert showing |
 
-### How to take them (simulator)
-
-1. Run the app in the simulator.
-2. **Cmd + S** saves the simulator window to Desktop,  
-   **or** **File → Save Screen** in the Simulator menu.
-3. Rename and move the file into `docs/screenshots/`.
-
-If images do not show on GitHub, make sure the folder is committed:
-
-```bash
-git add docs/screenshots/*.png README.md
-git commit -m "Add README and screenshots"
-git push
-```
-
 ---
 
 ## Troubleshooting
@@ -265,9 +224,3 @@ git push
 
 List devices: `xcrun simctl list devices available`  
 Use an exact name from that list in the `-destination` flag.
-
----
-
-## License
-
-Private take-home project. Adjust as needed for submission.
