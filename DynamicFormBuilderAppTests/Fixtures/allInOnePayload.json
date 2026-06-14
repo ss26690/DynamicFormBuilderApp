@@ -1,0 +1,73 @@
+{
+  "theme": {
+    "background_color": "#121212",
+    "text_color": "#F9FAFB",
+    "border_color": "#374151",
+    "error_color": "#B91C1C",
+    "accent_color": "#2563EB"
+  },
+  "form_title": "Campaign Setup",
+  "fields": [
+    {
+      "id": "campaign_name",
+      "order": 1,
+      "type": "TEXT",
+      "subtype": "PLAIN",
+      "label": "Campaign Name",
+      "max_length": 20,
+      "default_value": "Summer Sale 2026 - Extended Promotional Edition",
+      "required": true,
+      "error_message": "Campaign name is required"
+    },
+    {
+      "id": "destination_url",
+      "order": 3,
+      "type": "TEXT",
+      "subtype": "URI",
+      "label": "Destination URL",
+      "required": true
+    },
+    {
+      "id": "enable_ai_opt",
+      "order": 5,
+      "type": "TOGGLE",
+      "label": "Enable AI Optimization",
+      "required": false,
+      "default_value": false
+    },
+    {
+      "id": "billing_account",
+      "order": 2,
+      "type": "DROPDOWN",
+      "label": "Billing Account",
+      "options": [],
+      "required": true,
+      "error_message": "Please select a billing account"
+    },
+    {
+      "id": "promo_tags",
+      "order": 7,
+      "type": "CHECKBOX",
+      "label": "Promotional Tags",
+      "options": [
+        { "id": "sale", "label": "Sale" },
+        { "id": "new", "label": "New Arrival" }
+      ],
+      "default_values": ["sale"],
+      "required": true,
+      "condition": {
+        "field_id": "enable_ai_opt",
+        "operator": "equals",
+        "value": true,
+        "action": "show"
+      }
+    },
+    {
+      "id": "color_picker_field",
+      "order": 6,
+      "type": "COLOR_PICKER",
+      "label": "Brand Color",
+      "required": true
+    }
+  ]
+}

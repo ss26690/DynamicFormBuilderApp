@@ -1,0 +1,43 @@
+{
+  "theme": {
+    "background_color": "#FFFFFF",
+    "text_color": "#111827",
+    "border_color": "#D1D5DB",
+    "error_color": "#B91C1C",
+    "accent_color": "#2563EB"
+  },
+  "form_title": "Campaign Setup",
+  "fields": [
+    {
+      "id": "campaign_name",
+      "order": 1,
+      "type": "TEXT",
+      "subtype": "PLAIN",
+      "label": "Campaign Name",
+      "required": true
+    },
+    {
+      "id": "destination_url",
+      "order": 2,
+      "type": "TEXT",
+      "subtype": "URI",
+      "label": "Destination URL",
+      "required": true
+    },
+    {
+      "id": "enable_ai_opt",
+      "order": 3,
+      "type": "TOGGLE",
+      "label": "Enable AI Optimization",
+      "required": false
+    },
+    {
+      "id": "billing_account",
+      "order": 4,
+      "type": "DROPDOWN",
+      "label": "Billing Account",
+      "options": [],
+      "required": true
+    }
+  ]
+}
